@@ -17,22 +17,26 @@
     {
       "label": "Gute Kenntnisse",
       "items": [
-        "Java",
         "Kotlin",
-        "Python",
+        "Java",
+        "Spring Boot",
+        "TypeScript/JavaScript",
+        "Angular",
         "PHP",
-        "JavaScript (Angular)",
-        "C/C++",
+        "Laravel",
+        "Python",
+        "Rust",
         "SQL",
         "PostgreSQL",
-        "HTML"
+        "HTML",
+        "Git"
       ]
     },
     {
       "label": "Weitere",
       "items": [
+        "C/C++",
         "Swift",
-        "Rust",
         "MS Office"
       ]
     },
@@ -49,7 +53,12 @@
       "period": "08/2024 – 07/2026",
       "role": "Werkstudent Webentwicklung",
       "company": "Signal7 GmbH",
-      "description": "Implementierung von Projekt-/Rechnungs-/Urlaubsverwaltung (Webapp Kotlin/Spring Boot/Angular)"
+      "description": "Interne Webanwendungen für Projekt-, Rechnungs- und Urlaubsverwaltung",
+      "highlights": [
+        "Backend mit Kotlin und Spring Boot, Frontend mit Angular und TypeScript",
+        "Urlaubsverwaltung und Rechnungsverarbeitung maßgeblich mitentwickelt, beide produktiv im Einsatz",
+        "Elektronisches Rechnungsformat ZUGFeRD integriert"
+      ]
     },
     {
       "period": "04/2022 – 03/2024",
@@ -61,19 +70,21 @@
       "period": "01/2019 – 10/2019",
       "role": "Werkstudent Webentwicklung",
       "company": "BidX GmbH",
-      "description": "Amazon Advertising optimization (Webapp PHP/Laravel)"
+      "description": "Webanwendung zur Optimierung von Amazon-Werbung (PHP/Laravel)"
     },
     {
       "period": "2018",
       "role": "Service",
       "company": "Mise En Place Frankfurt",
-      "description": "Serviceaushilfe z. B. auf Messen und im Stadion"
+      "description": "Serviceaushilfe z. B. auf Messen und im Stadion",
+      "webOnly": true
     },
     {
       "period": "2016",
       "role": "Praktikum (6 Wochen)",
       "company": "H. Schneider Bauelemente GmbH",
-      "description": "Handwerk"
+      "description": "Handwerk",
+      "webOnly": true
     }
   ],
   "education": [
@@ -85,7 +96,7 @@
     },
     {
       "period": "2013 – 2016",
-      "role": "Schwerpunkt Datenverarbeitung",
+      "role": "Abitur, Schwerpunkt Datenverarbeitung",
       "company": "Hochtaunusschule Oberursel",
       "description": ""
     },

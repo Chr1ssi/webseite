@@ -4,6 +4,7 @@
     @for (pr of projects(); track pr.name) {
       <article class="card">
         <h3>{{ pr.name }} <small>{{ pr.tagline }}</small></h3>
+        @if (pr.url) { <a class="print-url" [href]="pr.url">{{ pr.url.replace('https://', '') }}</a> }
         <p>{{ pr.description }}</p>
         <ul class="highlights">@for (h of pr.highlights; track h) { <li>{{ h }}</li> }</ul>
         <ul class="chips">@for (t of pr.tech; track t) { <li>{{ t }}</li> }</ul>
