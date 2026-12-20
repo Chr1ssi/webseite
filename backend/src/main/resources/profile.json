@@ -133,9 +133,10 @@
       "tagline": "Selbst gehostete Infrastruktur",
       "description": "Ein Server mit 13 Diensten in Containern, dazu ein Raspberry Pi als zweiter Knoten. Gerade bereite ich den Umzug von Proxmox auf NixOS vor – danach steckt das komplette Homelab in einer einzigen, versionierten Konfiguration.",
       "highlights": [
-        "ZFS-Mirror und automatische Backups mit Aufbewahrungsregeln",
-        "Ausfallsicherer DNS: zwei Knoten mit VRRP-Failover",
+        "Öffentliche und interne Dienste getrennt, abgesichert mit Reverse Proxy, Firewall und CrowdSec",
         "Single Sign-On für alle Dienste über OpenID Connect",
+        "Ausfallsicherer DNS: zwei Knoten mit VRRP-Failover",
+        "ZFS-Mirror und automatische Backups mit Aufbewahrungsregeln",
         "Reverse Proxy, Monitoring und Dashboard aus einer gemeinsamen Routentabelle erzeugt",
         "Lokale KI-Modelle auf eigener GPU"
       ],
@@ -144,6 +145,7 @@
         "Proxmox",
         "ZFS",
         "OIDC",
+        "CrowdSec",
         "Linux"
       ],
       "url": ""
