@@ -11,9 +11,11 @@
 .highlights li::marker { content: "▹ "; color: var(--accent); }
 .more { margin-top: auto; padding-top: .5rem; font-family: var(--mono); font-size: .9rem; text-decoration: none; }
 .more:hover { text-decoration: underline; }
+.print-url { display: none; }
 
 @media print {
   .card > p, .card .more { display: none; }
+  .print-url { display: block; font-size: 9pt; text-decoration: none; }
   .cards { display: block; }
   .card { border: none; padding: 0; margin-bottom: .5rem; break-inside: avoid; }
   .card h3 { font-size: 11pt; } .card h3 small { display: inline; margin-left: .4rem; }

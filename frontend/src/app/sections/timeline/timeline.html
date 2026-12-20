@@ -2,10 +2,13 @@
   <h2><span>{{ number() }}</span> {{ heading() }}</h2>
   <ol class="timeline">
     @for (e of entries(); track $index) {
-      <li>
+      <li class="entry" [class.web-only]="e.webOnly">
         <span class="period">{{ e.period }}</span>
         <div><strong>{{ e.role }}</strong> <span class="company">· {{ e.company }}</span>
           @if (e.description) { <p>{{ e.description }}</p> }
+          @if (e.highlights?.length) {
+            <ul class="highlights">@for (h of e.highlights; track h) { <li>{{ h }}</li> }</ul>
+          }
         </div>
       </li>
     }

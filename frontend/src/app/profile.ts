@@ -11,6 +11,14 @@ export interface Profile {
   projects: Project[];
 }
 
-export interface Entry { period: string; role: string; company: string; description: string; }
+export interface Entry {
+  period: string;
+  role: string;
+  company: string;
+  description: string;
+  highlights?: string[];
+  /** Nur auf der Webseite zeigen, nicht im PDF-Lebenslauf. */
+  webOnly?: boolean;
+}
 export interface SkillGroup { label: string; items: string[]; }
 export interface Project { name: string; tagline: string; description: string; highlights: string[]; tech: string[]; url: string; }
